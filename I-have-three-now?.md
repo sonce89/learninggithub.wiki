@@ -1,0 +1,1 @@
+![pivo hladno](C:\Users\hello\Desktop\Bride\Bridesi Photos\207. Spomladanska poroka težave in rešitve na poti do sanjskega dne)
